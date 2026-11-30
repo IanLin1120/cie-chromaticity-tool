@@ -1,0 +1,4 @@
+.cache/
+web/
+dist/
+rsrc_windows_*.syso
